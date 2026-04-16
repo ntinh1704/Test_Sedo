@@ -1,0 +1,53 @@
+.leftPanel {
+  border-right: 1px solid #d4dced;
+  padding: 10px;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 10px;
+  min-height: 0;
+}
+
+.searchBox {
+  min-height: 34px;
+  border: 1px solid #d6dce6;
+  border-radius: 7px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: #96a0ad;
+}
+
+.searchBox input {
+  border: 0;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+}
+
+.categoryList {
+  min-height: 0;
+  overflow: auto;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+
+.categoryItem {
+  border: 1px solid #d7dde7;
+  background: #f8fafc;
+  min-height: 36px;
+  border-radius: 8px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.categoryIcon {
+  width: 18px;
+  display: inline-flex;
+  justify-content: center;
+}

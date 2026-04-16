@@ -1,0 +1,65 @@
+.tableWrap {
+  padding: 12px;
+  min-height: 0;
+  overflow: auto;
+  border-left: 1px solid #d4dced;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #e7edf5;
+  border-right: 1px solid #e7edf5;
+  padding: 9px 12px;
+  white-space: nowrap;
+}
+
+.table th {
+  background: #a8cdef;
+  text-align: left;
+  font-weight: 600;
+}
+
+.statusHeader {
+  width: 36px;
+  text-align: center;
+}
+
+.statusDot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.online {
+  background: #46b962;
+}
+
+.offline {
+  background: #ff1919;
+}
+
+.typeCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.typeIcon {
+  font-size: 14px;
+}
+
+.table th.iconCell,
+.table td.iconCell {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.infoIcon {
+  color: #2e86ff;
+}
